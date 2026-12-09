@@ -1,0 +1,21 @@
+
+{
+  "slots": [
+    {
+      "day": "Monday",
+      "time": "10:00 AM - 12:00 PM",
+      "location": "Room 101"
+    },
+    {
+      "day": "Wednesday",
+      "time": "02:00 PM - 04:00 PM",
+      "location": "Room 102"
+    },
+    {
+      "day": "Friday",
+      "time": "09:00 AM - 11:00 AM",
+      "location": "Room 103"
+    }
+  ]
+}
+
