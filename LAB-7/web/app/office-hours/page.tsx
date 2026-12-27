@@ -1,9 +1,9 @@
-
 import BookButton from "./BookButton";
+import { getOfficeHours } from "../../lib/office-hours";
+
 
 export default async function OfficeHours() {
-  const data = await import("./slots.json");
-  const slots = data.default.slots;
+  const slots = await getOfficeHours();
 
   return (
     <section>
@@ -17,16 +17,26 @@ export default async function OfficeHours() {
             <th>Day</th>
             <th>Time</th>
             <th>Location</th>
+            <th>Capacity</th>
+            <th>Booked</th>
+            <th>Seats Left</th>
             <th>Action</th>
           </tr>
         </thead>
 
         <tbody>
           {slots.map((slot) => (
-            <tr key={slot.day}>
+            <tr key={slot.id}>
               <td>{slot.day}</td>
-              <td>{slot.time}</td>
-              <td>{slot.location}</td>
+              <td>{slot.start} - {slot.end}</td>
+              <td>{slot.room}</td>
+              <td>{slot.capacity}</td>
+              <td>{slot.booked}</td>
+              <td>
+                {slot.seats_left > 0
+                  ? slot.seats_left
+                  : "Full"}
+              </td>
               <td>
                 <BookButton day={slot.day} />
               </td>
@@ -37,4 +47,5 @@ export default async function OfficeHours() {
     </section>
   );
 }
+
 
