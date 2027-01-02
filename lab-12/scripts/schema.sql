@@ -1,0 +1,13 @@
+
+CREATE TABLE slots (
+    id SERIAL PRIMARY KEY,
+    day VARCHAR(30) NOT NULL,
+    room VARCHAR(100) NOT NULL
+);
+
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    email VARCHAR(255) NOT NULL UNIQUE,
+    password_hash TEXT NOT NULL
+);
+
