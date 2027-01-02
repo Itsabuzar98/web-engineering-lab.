@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/abuzar/web-engineering-lab/lab-11/app/feedback/LivePreview.tsx"],"sourcesContent":["\"use client\";\n\nimport { useEffect, useRef } from \"react\";\n\nexport default function LivePreview() {\n  const previewRef = useRef<HTMLDivElement>(null);\n\n  useEffect(() => {\n    if (previewRef.current) {\n      previewRef.current.textContent = \"Live Preview Content\";\n    }\n  }, []);\n\n  return (\n    <div>\n      <h2>Live Preview</h2>\n      <div ref={previewRef}></div>\n    </div>\n  );\n}\n"],"names":["LivePreview","previewRef","current","textContent","ref"],"mappings":";;;;;AAEA;AAFA;;;AAIe,SAASA;IACtB,MAAMC,aAAa,IAAA,4NAAM,EAAiB;IAE1C,IAAA,+NAAS,EAAC;QACR,IAAIA,WAAWC,OAAO,EAAE;YACtBD,WAAWC,OAAO,CAACC,WAAW,GAAG;QACnC;IACF,GAAG,EAAE;IAEL,qBACE,2PAAC;;0BACC,2PAAC;0BAAG;;;;;;0BACJ,2PAAC;gBAAIC,KAAKH;;;;;;;;;;;;AAGhB"}},
+    {"offset": {"line": 45, "column": 0}, "map": {"version":3,"sources":["file:///home/abuzar/web-engineering-lab/lab-11/node_modules/next/src/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-ssr']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,mIACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}

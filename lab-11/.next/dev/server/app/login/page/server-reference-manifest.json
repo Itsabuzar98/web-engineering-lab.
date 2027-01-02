@@ -1,0 +1,15 @@
+{
+  "node": {
+    "40df06f7b243b40eebf2ca4d3fb477192eed1bc7d8": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": "[project]/lab-11/.next-internal/server/app/login/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/lab-11/app/login/page.tsx [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "$$RSC_SERVER_ACTION_0",
+      "filename": "lab-11/app/login/page.tsx"
+    }
+  },
+  "edge": {}
+}

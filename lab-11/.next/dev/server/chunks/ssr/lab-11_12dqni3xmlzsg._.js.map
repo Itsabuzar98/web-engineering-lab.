@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///home/abuzar/web-engineering-lab/lab-11/app/layout.tsx"],"sourcesContent":["\nimport type { Metadata } from \"next\";\n\nexport const metadata: Metadata = {\n  title: \"Lab 11 - Security\",\n  description: \"Authentication, Authorisation and XSS Security Lab\",\n};\n\nexport default function RootLayout({\n  children,\n}: Readonly<{\n  children: React.ReactNode;\n}>) {\n  return (\n    <html lang=\"en\">\n      <body>{children}</body>\n    </html>\n  );\n}\n\n"],"names":["metadata","title","description","RootLayout","children","lang"],"mappings":";;;;;;;;AAGO,MAAMA,WAAqB;IAChCC,OAAO;IACPC,aAAa;AACf;AAEe,SAASC,WAAW,EACjCC,QAAQ,EAGR;IACA,qBACE,2PAAC;QAAKC,MAAK;kBACT,cAAA,2PAAC;sBAAMD;;;;;;;;;;;AAGb"}},
+    {"offset": {"line": 34, "column": 0}, "map": {"version":3,"sources":["file:///home/abuzar/web-engineering-lab/lab-11/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,mIACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}

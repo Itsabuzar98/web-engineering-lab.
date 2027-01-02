@@ -1,0 +1,15 @@
+{
+  "node": {
+    "4056d178230e69cf05c11b8fd99b080e7b35846a6a": {
+      "workers": {
+        "app/instructor/page": {
+          "moduleId": "[project]/lab-11/.next-internal/server/app/instructor/page/actions.mjs { ACTIONS_MODULE0 => \"[project]/lab-11/app/instructor/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": true
+        }
+      },
+      "exportedName": "deleteBooking",
+      "filename": "lab-11/app/instructor/actions.ts"
+    }
+  },
+  "edge": {}
+}
